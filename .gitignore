@@ -1,0 +1,5 @@
+# Reference implementations
+pysap/
+.mcp.json
+.mcp*.json
+.claude/
